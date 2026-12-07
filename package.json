@@ -32,7 +32,7 @@
   "bugs": {
     "url": "https://github.com/mack-erel/whois2rdap/issues"
   },
-  "author": "Henry Jang <jang@hyochan.site>",
+  "author": "Henry Jang <github-whois2rdap@yrneh.dev>",
   "publishConfig": {
     "access": "public"
   },
